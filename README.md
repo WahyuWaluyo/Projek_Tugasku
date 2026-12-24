@@ -2,10 +2,10 @@
 
 ## Identitas Mahasiswa
 
-- Nama: [Nama Lengkap]
+- Nama: Wahyu Waluyo Jati
 - NIM: 2405101051
 - Kelas: 5D
-- Program Studi: [Program Studi]
+- Program Studi: Teknik Informatika
 - Mata Kuliah: Pemrograman Web Dasar
 - Tahun Akademik: 2026/2027 Ganjil
 
@@ -172,39 +172,3 @@ Seluruh endpoint berada di `backend/api/` dan menggunakan format JSON. Pada meto
 ## Screenshot Hasil Implementasi
 
 Seluruh screenshot hasil implementasi aplikasi tersedia di folder `screenshots/`.
-
-| No | Keterangan | File |
-|---|---|---|
-| 1 | Dashboard | `screenshots/01-dashboard.png` |
-| 2 | Halaman data (daftar mata kuliah) | `screenshots/02-halaman-data.png` |
-| 3 | Tambah data (form tambah tugas) | `screenshots/03-tambah-data.png` |
-| 4 | Edit data (ubah tugas) | `screenshots/04-edit-data.png` |
-| 5 | Hasil implementasi (kalender tugas) | `screenshots/05-hasil-implementasi.png` |
-| 6 | Tambahan: halaman masuk | `screenshots/06-login.png` |
-| 7 | Tambahan: kelola pengguna (admin) | `screenshots/07-kelola-pengguna.png` |
-| 8 | Tambahan: profil dan ubah kata sandi | `screenshots/08-profil.png` |
-
-### Dashboard
-![Dashboard](screenshots/01-dashboard.png)
-
-### Halaman Data
-![Halaman Data](screenshots/02-halaman-data.png)
-
-### Tambah Data
-![Tambah Data](screenshots/03-tambah-data.png)
-
-### Edit Data
-![Edit Data](screenshots/04-edit-data.png)
-
-### Hasil Implementasi
-![Hasil Implementasi](screenshots/05-hasil-implementasi.png)
-
-## Referensi
-
-- PHP Manual — PDO, `password_hash()`, dan Sessions: https://www.php.net/manual/
-- MDN Web Docs — Fetch API, HTML, CSS, dan JavaScript: https://developer.mozilla.org/
-- Dokumentasi phpMyAdmin: https://docs.phpmyadmin.net/
-- Dokumentasi MySQL dan MariaDB: https://dev.mysql.com/doc/ dan https://mariadb.com/kb/
-- XAMPP: https://www.apachefriends.org/
-- Google Fonts — Kalam dan Patrick Hand (font tampilan): https://fonts.google.com/
-- Materi dan modul perkuliahan Pemrograman Web Dasar.
